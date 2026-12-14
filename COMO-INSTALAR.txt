@@ -1,0 +1,10 @@
+TRINKO · Euskara aditzak (examen jueves 17/12)
+
+1. Crear el repositorio en https://github.com/new
+   - Nombre: trinko · Público · marcar «Add a README file» · Create repository
+2. Subir los archivos SUELTOS (no el ZIP): Add file → Upload files → arrastrar
+   index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png, apple-touch-icon.png → Commit changes
+3. Settings → Pages → Deploy from a branch → main → / (root) → Save.
+   Esperar el tic verde en la pestaña Actions (1-2 min).
+4. En el iPad: Safari → https://pepeperez14.github.io/trinko/ → Compartir → «Añadir a pantalla de inicio».
+   Abrir siempre desde ese icono (si se borra el historial de Safari se pierde el progreso: usar «Guardar copia»).
