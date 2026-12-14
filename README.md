@@ -1,0 +1,2 @@
+# trinko
+Euskara aditzak - Trinko
